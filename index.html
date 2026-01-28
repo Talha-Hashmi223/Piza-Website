@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etail - Virtual Store Experience</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    That is a classic, high-contrast restaurant layout! To get it exactly like the screenshot, we need to focus on the
+    specific font weight, the "Pizza" logo styling, and the dark background transparency of the navbar.
+
+    I've used Bootstrap 5 as the base and added custom CSS to match the colors and layout.
+
+    1. The HTML
+    This includes the navbar and the hero section structure shown in your image.
+
+    HTML
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pizza Delicious - Italian Cuisine</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700;800&family=Pacifico&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-black py-3">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <span class="pizza-icon me-2">🍕</span>
+                    <div class="logo-text">
+                        <span class="d-block pizza-title">PIZZA</span>
+                        <small class="d-block delicious-sub">DELICIOUS</small>
+                    </div>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto text-uppercase">
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./menu.html">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero-section d-flex align-items-center">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 text-white">
+                        <span class="script-font text-primary-yellow">Delicious</span>
+                        <h1 class="display-3 fw-bold text-uppercase mt-2 mb-4">Italian Cuisine</h1>
+                        <p class="lead mb-5 text-light opacity-75">A small river named Duden flows by their place and
+                            supplies it with the necessary regelialia.</p>
+                        <div class="hero-buttons">
+                            <a href="#" class="btn btn-yellow px-4 py-3 me-3">Order Now</a>
+                            <a href="#" class="btn btn-outline-white px-4 py-3">View Menu</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 text-center mt-5 mt-lg-0">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1000&auto=format&fit=crop"
+                            alt="Pizza" class="img-fluid pizza-rotate">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <div class="dots-container">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+        </header>
+
+        <section class="info-bar">
+            <div class="container-fluid p-0">
+                <div class="row g-0">
+                    <div class="col-lg-9 bg-black text-white p-4 p-md-5">
+                        <div class="row text-center text-md-start">
+                            <div class="col-md-4 mb-4 mb-md-0 d-flex align-items-center gap-3">
+                                <i class="fa-solid fa-phone text-warning fs-4"></i>
+                                <div>
+                                    <p class="mb-0">000 (123) 456 7890</p>
+                                    <small class="text-muted">A small river named Duden flows</small>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4 mb-md-0 d-flex align-items-center gap-3">
+                                <i class="fa-solid fa-location-dot text-warning fs-4"></i>
+                                <div>
+                                    <p class="mb-0">198 West 21th Street</p>
+                                    <small class="text-muted">Suite 721 New York NY 10016</small>
+                                </div>
+                            </div>
+                            <div class="col-md-4 d-flex align-items-center gap-3">
+                                <i class="fa-solid fa-clock text-warning fs-4"></i>
+                                <div>
+                                    <p class="mb-0">Open Monday-Friday</p>
+                                    <small class="text-muted">8:00am - 9:00pm</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 bg-warning p-4 p-md-5 d-flex align-items-center justify-content-center gap-4">
+                        <a href="#" class="text-white fs-5"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="text-white fs-5"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="text-white fs-5"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="welcome-section overflow-hidden">
+            <div class="row g-0">
+                <div class="col-lg-6 welcome-img"></div>
+                <div class="col-lg-6 bg-dark-slate text-white p-5 d-flex flex-column justify-content-center">
+                    <div class="p-lg-5">
+                        <h2 class="text-uppercase fw-bold mb-4">Welcome to <span class="text-warning">Pizza</span> a
+                            Restaurant</h2>
+                        <p class="opacity-50">On her way she met a copy. The copy warned the Little Blind Text, that
+                            where it came from it would have been rewritten a thousand times and everything that was
+                            left from its origin would be the word "and" and the Little Blind Text should turn around
+                            and return to its own, safe country.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section py-5">
+            <div class="container py-5">
+                <div class="row justify-content-center mb-5">
+                    <div class="col-md-7 text-center">
+                        <h2 class="text-uppercase fw-bold mb-3">Our Services</h2>
+                        <p class="services-subtitle">Far far away, behind the word mountains, far from the countries
+                            Vokalia and Consonantia, there live the blind texts.</p>
+                    </div>
+                </div>
+
+                <div class="row text-center mt-5">
+                    <div class="col-md-4 mb-4">
+                        <div class="service-item">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-apple-whole"></i>
+                            </div>
+                            <h5 class="text-uppercase fw-bold mt-4 mb-3">Healthy Foods</h5>
+                            <p class="text-muted small px-lg-4">Even the all-powerful Pointing has no control about the
+                                blind texts it is an almost unorthographic.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+                        <div class="service-item">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-truck-fast"></i>
+                            </div>
+                            <h5 class="text-uppercase fw-bold mt-4 mb-3">Fastest Delivery</h5>
+                            <p class="text-muted small px-lg-4">Even the all-powerful Pointing has no control about the
+                                blind texts it is an almost unorthographic.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+                        <div class="service-item">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-pizza-slice"></i>
+                            </div>
+                            <h5 class="text-uppercase fw-bold mt-4 mb-3">Original Recipes</h5>
+                            <p class="text-muted small px-lg-4">Even the all-powerful Pointing has no control about the
+                                blind texts it is an almost unorthographic.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="pizza-meals py-5">
+            <div class="container py-5">
+                <div class="row justify-content-center mb-5 text-center text-white">
+                    <div class="col-md-7">
+                        <h2 class="text-uppercase fw-bold mb-3">Hot Pizza Meals</h2>
+                        <p class="opacity-50 small">Far far away, behind the word mountains, far from the countries
+                            Vokalia and Consonantia, there live the blind texts.</p>
+                    </div>
+                </div>
+
+                <div class="row g-0">
+                    <div class="col-lg-3 col-md-6 order-1">
+                        <div class="menu-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1574071318508-1cdbad80ad50?q=80&w=800');">
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 order-2">
+                        <div class="menu-text">
+                            <h5 class="fw-bold">Italian Pizza</h5>
+                            <p class="small opacity-50">Far far away, behind the word mountains, far from the countries
+                                Vokalia.</p>
+                            <div class="d-flex align-items-center gap-3 mt-3">
+                                <span class="price">$2.90</span>
+                                <button class="btn btn-outline-white btn-sm">Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 order-3">
+                        <div class="menu-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=800');">
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 order-4">
+                        <div class="menu-text">
+                            <h5 class="fw-bold">Greek Pizza</h5>
+                            <p class="small opacity-50">Far far away, behind the word mountains, far from the countries
+                                Vokalia.</p>
+                            <div class="d-flex align-items-center gap-3 mt-3">
+                                <span class="price">$2.90</span>
+                                <button class="btn btn-outline-white btn-sm">Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 order-lg-5 order-6">
+                        <div class="menu-text">
+                            <h5 class="fw-bold">American Pizza</h5>
+                            <p class="small opacity-50">Far far away, behind the word mountains, far from the countries
+                                Vokalia.</p>
+                            <div class="d-flex align-items-center gap-3 mt-3">
+                                <span class="price">$2.90</span>
+                                <button class="btn btn-outline-white btn-sm">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 order-lg-6 order-5">
+                        <div class="menu-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1593504049359-74330189a345?q=80&w=800');">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 order-lg-7 order-8">
+                        <div class="menu-text">
+                            <h5 class="fw-bold">Tomatoe Pie</h5>
+                            <p class="small opacity-50">Far far away, behind the word mountains, far from the countries
+                                Vokalia.</p>
+                            <div class="d-flex align-items-center gap-3 mt-3">
+                                <span class="price">$2.90</span>
+                                <button class="btn btn-outline-white btn-sm">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 order-lg-8 order-7">
+                        <div class="menu-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?q=80&w=800');">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="menu-pricing-section py-5">
+            <div class="container py-5">
+                <div class="row justify-content-center mb-5 text-center text-white header-animate">
+                    <div class="col-md-7">
+                        <h2 class="text-uppercase fw-bold mb-3 display-5">Our Menu Pricing</h2>
+                        <div class="divider mb-3"><span></span><i class="orange-dot"></i><span></span></div>
+                        <p class="opacity-50 small">Far far away, behind the word mountains, far from the countries
+                            Vokalia and Consonantia, there live the blind texts.</p>
+                    </div>
+                </div>
+
+                <div class="row g-5">
+                    <div class="col-lg-6 menu-column-left">
+                        <div class="menu-item">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" alt="Pizza"
+                                class="menu-thumb">
+                            <div class="menu-details">
+                                <div class="menu-title-row">
+                                    <h5 class="m-0">Italian Pizza</h5>
+                                    <span class="dotted-line"></span>
+                                    <span class="price">$20.00</span>
+                                </div>
+                                <p class="description">A small river named Duden flows by their place and supplies</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" alt="Pizza"
+                                class="menu-thumb">
+                            <div class="menu-details">
+                                <div class="menu-title-row">
+                                    <h5 class="m-0">Hawaiian Pizza</h5>
+                                    <span class="dotted-line"></span>
+                                    <span class="price">$29.00</span>
+                                </div>
+                                <p class="description">A small river named Duden flows by their place and supplies</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" alt="Pizza"
+                                class="menu-thumb">
+                            <div class="menu-details">
+                                <div class="menu-title-row">
+                                    <h5 class="m-0">Greek Pizza</h5>
+                                    <span class="dotted-line"></span>
+                                    <span class="price">$20.00</span>
+                                </div>
+                                <p class="description">A small river named Duden flows by their place and supplies</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 menu-column-right">
+                        <div class="menu-item">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" alt="Pizza"
+                                class="menu-thumb">
+                            <div class="menu-details">
+                                <div class="menu-title-row">
+                                    <h5 class="m-0">Bacon Crispy Thins</h5>
+                                    <span class="dotted-line"></span>
+                                    <span class="price">$20.00</span>
+                                </div>
+                                <p class="description">A small river named Duden flows by their place and supplies</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" alt="Pizza"
+                                class="menu-thumb">
+                            <div class="menu-details">
+                                <div class="menu-title-row">
+                                    <h5 class="m-0">Ultimate Overload</h5>
+                                    <span class="dotted-line"></span>
+                                    <span class="price">$20.00</span>
+                                </div>
+                                <p class="description">A small river named Duden flows by their place and supplies</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" alt="Pizza"
+                                class="menu-thumb">
+                            <div class="menu-details">
+                                <div class="menu-title-row">
+                                    <h5 class="m-0">Ham & Pineapple</h5>
+                                    <span class="dotted-line"></span>
+                                    <span class="price">$20.00</span>
+                                </div>
+                                <p class="description">A small river named Duden flows by their place and supplies</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        To recreate the Gallery and Stats Counter section from your final screenshot with high-end GSAP animations, we
+        will implement a "Focus Zoom" gallery and an "Auto-Counting" stat section that triggers when you scroll down.
+
+        1. The HTML Structure
+        This section is divided into the top Image Gallery and the bottom Statistics Counter.
+
+        HTML
+
+        <!DOCTYPE html>
+        <html lang="en">
+
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Pizza Stats & Gallery</title>
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap"
+                rel="stylesheet">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+            <link rel="stylesheet" href="style.css">
+        </head>
+
+        <body>
+
+            <section class="gallery-wrapper g-0 row">
+                <div class="col-md-3 gallery-item">
+                    <div class="img-box"
+                        style="background-image: url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=800');">
+                    </div>
+                </div>
+                <div class="col-md-3 gallery-item">
+                    <div class="img-box"
+                        style="background-image: url('https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=800');">
+                    </div>
+                </div>
+                <div class="col-md-3 gallery-item">
+                    <div class="img-box"
+                        style="background-image: url('https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=800');">
+                    </div>
+                </div>
+                <div class="col-md-3 gallery-item">
+                    <div class="img-box"
+                        style="background-image: url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=800');">
+                    </div>
+                </div>
+            </section>
+
+            <section class="stats-section py-5">
+                <div class="container py-5">
+                    <div class="row text-center text-white">
+                        <div class="col-md-3 stat-box">
+                            <div class="icon-square mb-4">
+                                <i class="fa-solid fa-pizza-slice"></i>
+                            </div>
+                            <h2 class="counter" data-target="100">12</h2>
+                            <p class="text-uppercase small opacity-75">Pizza Branches</p>
+                        </div>
+                        <div class="col-md-3 stat-box">
+                            <div class="icon-square mb-4">
+                                <i class="fa-solid fa-medal"></i>
+                            </div>
+                            <h2 class="counter" data-target="85">86</h2>
+                            <p class="text-uppercase small opacity-75">Number of Awards</p>
+                        </div>
+                        <div class="col-md-3 stat-box">
+                            <div class="icon-square mb-4">
+                                <i class="fa-solid fa-face-smile"></i>
+                            </div>
+                            <h2 class="counter" data-target="10567">77</h2>
+                            <p class="text-uppercase small opacity-75">Happy Customers</p>
+                        </div>
+                        <div class="col-md-3 stat-box">
+                            <div class="icon-square mb-4">
+                                <i class="fa-solid fa-user-group"></i>
+                            </div>
+                            <h2 class="counter" data-target="900">89</h2>
+                            <p class="text-uppercase small opacity-75">Staff</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <section class="menu-tabs-section overflow-hidden">
+    <div class="row g-0">
+        <div class="col-lg-4 d-none d-lg-block left-image-side">
+            </div>
+
+        <div class="col-lg-8 bg-chalkboard p-4 p-md-5">
+            <div class="container-fluid py-lg-4">
+                
+                <div class="tabs-nav d-flex flex-wrap gap-2 mb-5">
+                    <button class="menu-tab-btn active" data-category="pizza">Pizza</button>
+                    <button class="menu-tab-btn" data-category="drinks">Drinks</button>
+                    <button class="menu-tab-btn" data-category="burgers">Burgers</button>
+                    <button class="menu-tab-btn" data-category="pasta">Pasta</button>
+                </div>
+
+                <div id="menu-container" class="row">
+                    <div class="col-md-4 mb-4 menu-item-card">
+                        <div class="text-center text-white px-3">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Pizza" class="menu-img-circle mb-4">
+                            <h5 class="fw-bold mb-3">Italian Pizza</h5>
+                            <p class="small opacity-50 mb-3">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                            <span class="d-block text-warning fw-bold mb-3">$2.90</span>
+                            <button class="btn btn-outline-white-thin btn-sm">Add to cart</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4 menu-item-card">
+                        <div class="text-center text-white px-3">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Pizza" class="menu-img-circle mb-4">
+                            <h5 class="fw-bold mb-3">Italian Pizza</h5>
+                            <p class="small opacity-50 mb-3">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                            <span class="d-block text-warning fw-bold mb-3">$2.90</span>
+                            <button class="btn btn-outline-white-thin btn-sm">Add to cart</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4 menu-item-card">
+                        <div class="text-center text-white px-3">
+                            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47" alt="Pizza" class="menu-img-circle mb-4">
+                            <h5 class="fw-bold mb-3">Italian Pizza</h5>
+                            <p class="small opacity-50 mb-3">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                            <span class="d-block text-warning fw-bold mb-3">$2.90</span>
+                            <button class="btn btn-outline-white-thin btn-sm">Add to cart</button>
+                        </div>
+                    </div>
+                </div> </div>
+        </div>
+    </div>
+</section>
+
+
+<footer class="footer-section pt-5 pb-3">
+    <div class="container pt-5">
+        <div class="row g-4 mb-5">
+            
+            <div class="col-lg-3 col-md-6 footer-column">
+                <h5 class="text-white fw-bold text-uppercase mb-4">About Us</h5>
+                <p class="text-muted small lh-lg">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                <div class="footer-social d-flex gap-3 mt-4">
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 footer-column">
+                <h5 class="text-white fw-bold text-uppercase mb-4">Recent Blog</h5>
+                <div class="blog-entry d-flex gap-3 mb-3">
+                    <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?q=80&w=100');"></div>
+                    <div>
+                        <h6 class="text-white small mb-1"><a href="#" class="text-decoration-none text-white">Even the all-powerful Pointing...</a></h6>
+                        <small class="text-muted d-block"><i class="fa-solid fa-calendar-days me-1"></i> Sept 10, 2025</small>
+                        <small class="text-muted"><i class="fa-solid fa-user me-1"></i> Admin</small>
+                    </div>
+                </div>
+                <div class="blog-entry d-flex gap-3">
+                    <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=100');"></div>
+                    <div>
+                        <h6 class="text-white small mb-1"><a href="#" class="text-decoration-none text-white">Even the all-powerful Pointing...</a></h6>
+                        <small class="text-muted d-block"><i class="fa-solid fa-calendar-days me-1"></i> Sept 10, 2025</small>
+                        <small class="text-muted"><i class="fa-solid fa-user me-1"></i> Admin</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-md-6 footer-column">
+                <h5 class="text-white fw-bold text-uppercase mb-4">Services</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Cooked</a></li>
+                    <li><a href="#">Deliver</a></li>
+                    <li><a href="#">Quality Foods</a></li>
+                    <li><a href="#">Mixed</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-md-6 footer-column">
+                <h5 class="text-white fw-bold text-uppercase mb-4">Have a Question?</h5>
+                <div class="d-flex gap-3 mb-3 text-muted small">
+                    <i class="fa-solid fa-location-dot text-white mt-1"></i>
+                    <span>198 West 21th Street, Suite 721 New York NY 10016</span>
+                </div>
+                <div class="d-flex gap-3 mb-3 text-muted small">
+                    <i class="fa-solid fa-phone text-white mt-1"></i>
+                    <span>000 (123) 456 7890</span>
+                </div>
+                <div class="d-flex gap-3 text-muted small">
+                    <i class="fa-solid fa-envelope text-white mt-1"></i>
+                    <span>info@pizzadelicious.com</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="row pt-4 border-top border-secondary">
+            <div class="col-12 text-center text-muted small">
+                <p>Copyright &copy; 2026 All rights reserved | This template is made with <i class="fa-solid fa-heart text-warning"></i> by Gemini</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+            <script src="script.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+        </body>
+
+        </html>
